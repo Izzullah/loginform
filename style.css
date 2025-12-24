@@ -1,0 +1,32 @@
+body{
+    background-color:grey;
+    align-content: center;
+}
+.card{
+    background-color:white;
+    width: 300px;
+    margin-left: 40%;
+    text-align: center;
+    
+}
+h2{
+    color: brown;
+}
+p{
+    color: blue;
+}
+button{
+   background-color:green ;
+   font-size: large;
+   color:rgb(127, 48, 48);
+
+ width: 90px;
+}
+.note{
+    background-color:white;
+    width: 300px;
+    margin-left: 40%;
+    text-align: center;
+    color: orange;
+
+}

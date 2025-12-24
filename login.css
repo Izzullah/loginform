@@ -1,0 +1,54 @@
+*{
+    font-family: 'Lucida Sans';
+    font-size: 20px;
+}
+.login-form{
+    margin: auto;
+    background-color: white;
+    width: fit-content;
+    padding: 40px;
+    margin-top: 100px;
+    border-radius: 30px;
+}
+
+h2{
+    color: gray;
+    font-family: 'Lucida Sans';
+    font-size: 30px;
+    text-align: center;
+    margin-top: 0;
+}
+
+body{
+    background-color: gray;
+}
+
+.field{
+    display: grid;
+    padding-top: 40px;
+}
+
+.field input{
+    height: 50px;
+    width: 350px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+.submit{
+    width: inherit;
+    margin-top: 40px;
+}
+
+.submit button{
+    width: 100%;
+    padding: 15px;
+    border-radius: 5px;
+    color: white;
+    background-color: gray;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
